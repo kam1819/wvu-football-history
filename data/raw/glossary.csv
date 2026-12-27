@@ -1,0 +1,21 @@
+Rk -- Rank
+Conf -- Conference
+Overall
+W -- Wins
+L -- Losses
+T -- Ties
+Pct -- Win-Loss Percentage
+Conference
+W -- Conference Wins
+L -- Conference Losses
+T -- Conference Ties
+Pct -- Conference Win-Loss Percentage
+SRS
+"SRS -- Simple Rating System; a rating that takes into account average point differential and strength of schedule. The rating is denominated in points above/below average, where zero is average."
+"SOS -- Strength of Schedule; a rating of strength of schedule. The rating is denominated in points above/below average, where zero is average."
+Polls
+AP Pre -- Rank in preseason AP poll
+AP High -- Highest rank in AP poll during season
+AP Post -- Rank in final AP poll
+CFP High -- Highest College Football Playoff ranking during season
+CFP Final -- Final rank in College Football Playoff rankings
