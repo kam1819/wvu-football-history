@@ -62,3 +62,32 @@ The initial dataset contains 114 season records spanning
 This is an independent historical and data analytics project
 and is not officially affiliated with West Virginia University.
 
+
+
+
+## Data Sources and Attribution
+
+Historical football statistics used in this project are sourced
+from **Sports Reference LLC**, specifically its College Football
+database.
+
+- [College Football at Sports Reference](https://www.sports-reference.com/cfb/)
+- [Sports Reference Terms of Use](https://www.sports-reference.com/termsofuse.html)
+- [Sports Reference Data Use Policy](https://www.sports-reference.com/data_use.html)
+
+All statistical data obtained from Sports Reference is credited
+to Sports Reference LLC.
+
+This project transforms historical football statistics into
+interactive visualizations, statistical analyses, and geospatial
+representations of West Virginia University football history.
+
+Data cleaning, statistical analysis, geographic enrichment,
+dashboard development, and visualizations are independently
+developed for this project.
+
+## Disclaimer
+
+This is an independent historical and data analytics project
+and is not officially affiliated with, sponsored by, or endorsed
+by West Virginia University or Sports Reference LLC.
