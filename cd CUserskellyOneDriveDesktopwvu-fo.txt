@@ -1,0 +1,3 @@
+cd "C:\Users\kelly\OneDrive\Desktop\wvu-football-history"
+
+jupyter notebook

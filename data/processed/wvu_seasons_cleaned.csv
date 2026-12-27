@@ -1,0 +1,115 @@
+rank,season,conference,wins,losses,ties,win_pct,conference_wins,conference_losses,conference_ties,conference_win_pct,srs,sos,ap_preseason,ap_high,ap_final,cfp_high,cfp_final,coaches,bowl,notes,conference_original,games_played,calculated_win_pct,decade,decade_label,season_result,bowl_appearance,bowl_name,bowl_result,bowl_win,estimated_scoring_margin,ap_preseason_ranked,ap_ranked_during_season,ap_final_ranked,win_pct_difference,conference_games,calculated_conference_win_pct
+114,1909,Independent,4,3,2,0.556,,,,,1.29,-1.04,,,,,,C.A. Lueder (4-3-2),,,Ind,9,0.5555555555555556,1900,1900s,Winning Season,False,,,,2.33,False,False,False,0.0004444444444444695,,
+113,1913,Independent,3,4,2,0.444,,,,,-6.06,-1.84,,,,,,Edwin Sweetland (3-4-2),,,Ind,9,0.4444444444444444,1910,1910s,Losing Season,False,,,,-4.22,False,False,False,0.000444444444444414,,
+112,1914,Independent,5,4,0,0.556,,,,,1.01,-3.1,,,,,,Sol Metzger (5-4),,,Ind,9,0.5555555555555556,1910,1910s,Winning Season,False,,,,4.11,False,False,False,0.0004444444444444695,,
+111,1915,Independent,5,1,1,0.786,,,,,11.34,-4.09,,,,,,Sol Metzger (5-1-1),,,Ind,7,0.7857142857142857,1910,1910s,Winning Season,False,,,,15.43,False,False,False,0.00028571428571433355,,
+110,1916,Independent,5,2,2,0.667,,,,,9.25,-0.2,,,,,,Mont McIntire (5-2-2),,,Ind,9,0.6666666666666666,1910,1910s,Winning Season,False,,,,9.45,False,False,False,0.00033333333333340764,,
+109,1917,Independent,6,3,1,0.65,,,,,11.76,4.76,,,,,,Mont McIntire (6-3-1),,,Ind,10,0.65,1910,1910s,Winning Season,False,,,,7.0,False,False,False,0.0,,
+108,1919,Independent,8,2,0,0.8,,,,,14.84,0.64,,,,,,Mont McIntire (8-2),,,Ind,10,0.8,1910,1910s,Winning Season,False,,,,14.2,False,False,False,0.0,,
+107,1920,Independent,5,4,1,0.55,,,,,1.96,1.36,,,,,,Mont McIntire (5-4-1),,,Ind,10,0.55,1920,1920s,Winning Season,False,,,,0.6,False,False,False,0.0,,
+106,1921,Independent,5,4,1,0.55,,,,,3.22,-1.09,,,,,,Clarence Spears (5-4-1),,,Ind,10,0.55,1920,1920s,Winning Season,False,,,,4.31,False,False,False,0.0,,
+105,1922,Independent,10,0,1,0.955,,,,,14.25,-2.02,,,,,,Clarence Spears (10-0-1),San Diego East-West Christmas Classic (W),,Ind,11,0.9545454545454546,1920,1920s,Winning Season,True,San Diego East-West Christmas Classic,W,True,16.27,False,False,False,0.0004545454545453742,,
+104,1923,Independent,7,1,1,0.833,,,,,14.29,-0.16,,,,,,Clarence Spears (7-1-1),,,Ind,9,0.8333333333333334,1920,1920s,Winning Season,False,,,,14.45,False,False,False,0.00033333333333340764,,
+103,1924,Independent,8,1,0,0.889,,,,,15.76,-0.02,,,,,,Clarence Spears (8-1),,,Ind,9,0.8888888888888888,1920,1920s,Winning Season,False,,,,15.78,False,False,False,0.00011111111111117289,,
+102,1925,Independent,8,1,0,0.889,,,,,10.05,-4.51,,,,,,Ira Rodgers (8-1),,,Ind,9,0.8888888888888888,1920,1920s,Winning Season,False,,,,14.56,False,False,False,0.00011111111111117289,,
+101,1926,Independent,6,4,0,0.6,,,,,0.09,-2.41,,,,,,Ira Rodgers (6-4),,,Ind,10,0.6,1920,1920s,Winning Season,False,,,,2.5,False,False,False,0.0,,
+100,1927,Independent,2,4,3,0.389,,,,,-0.84,3.71,,,,,,Ira Rodgers (2-4-3),,,Ind,9,0.3888888888888889,1920,1920s,Losing Season,False,,,,-4.55,False,False,False,0.00011111111111111738,,
+99,1928,Independent,8,2,0,0.8,,,,,6.43,-5.17,,,,,,Ira Rodgers (8-2),,,Ind,10,0.8,1920,1920s,Winning Season,False,,,,11.6,False,False,False,0.0,,
+98,1929,Independent,4,3,3,0.55,,,,,-1.05,-0.95,,,,,,Ira Rodgers (4-3-3),,,Ind,10,0.55,1920,1920s,Winning Season,False,,,,-0.1,False,False,False,0.0,,
+97,1930,Independent,5,5,0,0.5,,,,,0.48,0.48,,,,,,Ira Rodgers (5-5),,,Ind,10,0.5,1930,1930s,Even Season,False,,,,0.0,False,False,False,0.0,,
+96,1931,Independent,4,6,0,0.4,,,,,-2.5,0.5,,,,,,Greasy Neale (4-6),,,Ind,10,0.4,1930,1930s,Losing Season,False,,,,-3.0,False,False,False,0.0,,
+95,1932,Independent,5,5,0,0.5,,,,,-0.78,-3.28,,,,,,Greasy Neale (5-5),,,Ind,10,0.5,1930,1930s,Even Season,False,,,,2.5,False,False,False,0.0,,
+94,1933,Independent,3,5,3,0.409,,,,,-4.93,-0.2,,,,,,Greasy Neale (3-5-3),,,Ind,11,0.4090909090909091,1930,1930s,Losing Season,False,,,,-4.73,False,False,False,9.090909090914145e-05,,
+93,1934,Independent,6,4,0,0.6,,,,,2.76,1.86,,,,,,Trusty Tallman (6-4),,,Ind,10,0.6,1930,1930s,Winning Season,False,,,,0.9,False,False,False,0.0,,
+92,1935,Independent,3,4,2,0.444,,,,,-1.89,-2.55,,,,,,Trusty Tallman (3-4-2),,,Ind,9,0.4444444444444444,1930,1930s,Losing Season,False,,,,0.66,False,False,False,0.000444444444444414,,
+91,1936,Independent,6,4,0,0.6,,,,,-1.43,-4.53,,,,,,Trusty Tallman (6-4),,,Ind,10,0.6,1930,1930s,Winning Season,False,,,,3.1,False,False,False,0.0,,
+90,1937,Independent,8,1,1,0.85,,,,,4.79,-5.21,,,,,,Marshall Glenn (8-1-1),Sun Bowl (W),,Ind,10,0.85,1930,1930s,Winning Season,True,Sun Bowl,W,True,10.0,False,False,False,0.0,,
+89,1938,Independent,4,5,1,0.45,,,,,-3.74,-1.84,,,,,,Marshall Glenn (4-5-1),,,Ind,10,0.45,1930,1930s,Losing Season,False,,,,-1.9,False,False,False,0.0,,
+88,1939,Independent,2,6,1,0.278,,,,,-6.23,-1.34,,,,,,Marshall Glenn (2-6-1),,,Ind,9,0.2777777777777778,1930,1930s,Losing Season,False,,,,-4.89,False,False,False,0.00022222222222223476,,
+87,1940,Independent,4,4,1,0.5,,,,,-2.31,-2.98,,,,,,Bill Kern (4-4-1),,,Ind,9,0.5,1940,1940s,Even Season,False,,,,0.67,False,False,False,0.0,,
+86,1941,Independent,4,6,0,0.4,,,,,-2.23,0.37,,,,,,Bill Kern (4-6),,,Ind,10,0.4,1940,1940s,Losing Season,False,,,,-2.6,False,False,False,0.0,,
+85,1942,Independent,5,4,0,0.556,,,,,3.48,-0.3,,,,,,Bill Kern (5-4),,,Ind,9,0.5555555555555556,1940,1940s,Winning Season,False,,,,3.78,False,False,False,0.0004444444444444695,,
+84,1943,Independent,4,3,0,0.571,,,,,-2.2,-4.63,,,,,,Ira Rodgers (4-3),,,Ind,7,0.5714285714285714,1940,1940s,Winning Season,False,,,,2.43,False,False,False,0.0004285714285714448,,
+83,1944,Independent,5,3,1,0.611,,,,,0.0,-3.0,,,,,,Ira Rodgers (5-3-1),,,Ind,9,0.6111111111111112,1940,1940s,Winning Season,False,,,,3.0,False,False,False,0.00011111111111117289,,
+82,1945,Independent,2,6,1,0.278,,,,,-7.98,-4.21,,,,,,Ira Rodgers (2-6-1),,,Ind,9,0.2777777777777778,1940,1940s,Losing Season,False,,,,-3.77,False,False,False,0.00022222222222223476,,
+81,1946,Independent,5,5,0,0.5,,,,,-1.24,-0.34,,,,,,Bill Kern (5-5),,,Ind,10,0.5,1940,1940s,Even Season,False,,,,-0.9,False,False,False,0.0,,
+80,1947,Independent,6,4,0,0.6,,,,,6.44,-2.07,,,,,,Bill Kern (6-4),,,Ind,10,0.6,1940,1940s,Winning Season,False,,,,8.51,False,False,False,0.0,,
+79,1948,Independent,9,3,0,0.75,,,,,3.11,-5.72,,,,,,Dudley DeGroot (9-3),Sun Bowl (W),,Ind,12,0.75,1940,1940s,Winning Season,True,Sun Bowl,W,True,8.83,False,False,False,0.0,,
+78,1949,Independent,4,6,1,0.409,,,,,-5.7,-2.33,,,,,,Dudley DeGroot (4-6-1),,,Ind,11,0.4090909090909091,1940,1940s,Losing Season,False,,,,-3.37,False,False,False,9.090909090914145e-05,,
+77,1950,Southern Conference,2,8,0,0.2,1,3,0,0.25,-10.3,-2.5,,,,,,Art Lewis (2-8),,,Southern,10,0.2,1950,1950s,Losing Season,False,,,,-7.8,False,False,False,0.0,4,0.25
+76,1951,Southern Conference,5,5,0,0.5,2,3,0,0.4,-3.58,-3.38,,,,,,Art Lewis (5-5),,,Southern,10,0.5,1950,1950s,Even Season,False,,,,-0.2,False,False,False,0.0,5,0.4
+75,1952,Southern Conference,7,2,0,0.778,5,1,0,0.833,6.59,-5.08,,,,,,Art Lewis (7-2),,,Southern,9,0.7777777777777778,1950,1950s,Winning Season,False,,,,11.67,False,False,False,0.00022222222222223476,6,0.8333333333333334
+74,1953,Southern Conference,8,2,0,0.8,4,0,0,1.0,6.68,-4.42,16,5,10,,,Art Lewis (8-2),Sugar Bowl (L),,Southern,10,0.8,1950,1950s,Winning Season,True,Sugar Bowl,L,False,11.1,True,True,True,0.0,4,1.0
+73,1954,Southern Conference,8,1,0,0.889,3,0,0,1.0,10.94,-2.39,,7,12,,,Art Lewis (8-1),,,Southern,9,0.8888888888888888,1950,1950s,Winning Season,False,,,,13.33,False,True,True,0.00011111111111117289,3,1.0
+72,1955,Southern Conference,8,2,0,0.8,4,0,0,1.0,10.42,-2.78,19,6,19,,,Art Lewis (8-2),,,Southern,10,0.8,1950,1950s,Winning Season,False,,,,13.2,True,True,True,0.0,4,1.0
+71,1956,Southern Conference,6,4,0,0.6,5,0,0,1.0,3.51,1.11,,20,,,,Art Lewis (6-4),,,Southern,10,0.6,1950,1950s,Winning Season,False,,,,2.4,False,True,False,0.0,5,1.0
+70,1957,Southern Conference,7,2,1,0.75,3,0,0,1.0,6.86,0.96,,,,,,Art Lewis (7-2-1),,,Southern,10,0.75,1950,1950s,Winning Season,False,,,,5.9,False,False,False,0.0,3,1.0
+69,1958,Southern Conference,4,5,1,0.45,4,0,0,1.0,3.24,0.64,,13,,,,Art Lewis (4-5-1),,,Southern,10,0.45,1950,1950s,Losing Season,False,,,,2.6,False,True,False,0.0,4,1.0
+68,1959,Southern Conference,3,7,0,0.3,2,2,0,0.5,-7.31,1.7,,,,,,Art Lewis (3-7),,,Southern,10,0.3,1950,1950s,Losing Season,False,,,,-9.01,False,False,False,0.0,4,0.5
+67,1960,Southern Conference,0,8,2,0.1,0,2,1,0.167,-14.33,2.57,,,,,,Gene Corum (0-8-2),,,Southern,10,0.1,1960,1960s,Losing Season,False,,,,-16.9,False,False,False,0.0,3,0.16666666666666666
+66,1961,Southern Conference,4,6,0,0.4,2,1,0,0.667,0.38,1.48,,,,,,Gene Corum (4-6),,,Southern,10,0.4,1960,1960s,Losing Season,False,,,,-1.1,False,False,False,0.0,3,0.6666666666666666
+65,1962,Southern Conference,8,2,0,0.8,4,0,0,1.0,5.13,-0.97,,,,,,Gene Corum (8-2),,,Southern,10,0.8,1960,1960s,Winning Season,False,,,,6.1,False,False,False,0.0,4,1.0
+64,1963,Southern Conference,4,6,0,0.4,3,1,0,0.75,-0.23,3.27,,,,,,Gene Corum (4-6),,,Southern,10,0.4,1960,1960s,Losing Season,False,,,,-3.5,False,False,False,0.0,4,0.75
+63,1964,Southern Conference,7,4,0,0.636,5,0,0,1.0,-1.65,0.62,,,,,,Gene Corum (7-4),Liberty Bowl (L),,Southern,11,0.6363636363636364,1960,1960s,Winning Season,True,Liberty Bowl,L,False,-2.27,False,False,False,0.0003636363636363438,5,1.0
+62,1965,Southern Conference,6,4,0,0.6,4,0,0,1.0,-0.63,-2.03,,,,,,Gene Corum (6-4),,,Southern,10,0.6,1960,1960s,Winning Season,False,,,,1.4,False,False,False,0.0,4,1.0
+61,1966,Southern Conference,3,5,2,0.4,3,0,0,1.0,-6.83,-2.53,,,,,,Jim Carlen (3-5-2),,,Southern,10,0.4,1960,1960s,Losing Season,False,,,,-4.3,False,False,False,0.0,3,1.0
+60,1967,Southern Conference,5,4,1,0.55,3,0,1,0.875,4.06,-0.34,,,,,,Jim Carlen (5-4-1),,,Southern,10,0.55,1960,1960s,Winning Season,False,,,,4.4,False,False,False,0.0,4,0.875
+59,1968,Independent,7,3,0,0.7,,,,,5.47,-1.14,,,,,,Jim Carlen (7-3),,,Ind,10,0.7,1960,1960s,Winning Season,False,,,,6.61,False,False,False,0.0,,
+58,1969,Independent,10,1,0,0.909,,,,,9.8,-4.3,,16,17,,,Jim Carlen (10-1),Peach Bowl (W),,Ind,11,0.9090909090909091,1960,1960s,Winning Season,True,Peach Bowl,W,True,14.1,False,True,True,9.090909090903043e-05,,
+57,1970,Independent,8,3,0,0.727,,,,,-0.69,-7.96,20,11,,,,Bobby Bowden (8-3),,,Ind,11,0.7272727272727273,1970,1970s,Winning Season,False,,,,7.27,True,True,False,0.00027272727272731334,,
+56,1971,Independent,7,4,0,0.636,,,,,4.12,-0.88,,,,,,Bobby Bowden (7-4),,,Ind,11,0.6363636363636364,1970,1970s,Winning Season,False,,,,5.0,False,False,False,0.0003636363636363438,,
+55,1972,Independent,8,4,0,0.667,,,,,7.55,-1.62,,18,,,,Bobby Bowden (8-4),Peach Bowl (L),,Ind,12,0.6666666666666666,1970,1970s,Winning Season,True,Peach Bowl,L,False,9.17,False,True,False,0.00033333333333340764,,
+54,1973,Independent,6,5,0,0.545,,,,,2.45,4.81,,20,,,,Bobby Bowden (6-5),,,Ind,11,0.5454545454545454,1970,1970s,Winning Season,False,,,,-2.36,False,True,False,0.0004545454545453742,,
+53,1974,Independent,4,7,0,0.364,,,,,2.1,3.65,,,,,,Bobby Bowden (4-7),,,Ind,11,0.36363636363636365,1970,1970s,Losing Season,False,,,,-1.55,False,False,False,0.0003636363636363438,,
+52,1975,Independent,9,3,0,0.75,,,,,11.81,4.23,,10,20,,,Bobby Bowden (9-3),Peach Bowl (W),,Ind,12,0.75,1970,1970s,Winning Season,True,Peach Bowl,W,True,7.58,False,True,True,0.0,,
+51,1976,Independent,5,6,0,0.455,,,,,4.29,6.29,,,,,,Frank Cignetti (5-6),,,Ind,11,0.45454545454545453,1970,1970s,Losing Season,False,,,,-2.0,False,False,False,0.00045454545454548523,,
+50,1977,Independent,5,6,0,0.455,,,,,4.04,5.77,,17,,,,Frank Cignetti (5-6),,,Ind,11,0.45454545454545453,1970,1970s,Losing Season,False,,,,-1.73,False,True,False,0.00045454545454548523,,
+49,1978,Independent,2,9,0,0.182,,,,,-7.41,5.23,,,,,,Frank Cignetti (2-9),,,Ind,11,0.18181818181818182,1970,1970s,Losing Season,False,,,,-12.64,False,False,False,0.0001818181818181719,,
+48,1979,Independent,5,6,0,0.455,,,,,1.11,7.39,,,,,,Frank Cignetti (5-6),,,Ind,11,0.45454545454545453,1970,1970s,Losing Season,False,,,,-6.28,False,False,False,0.00045454545454548523,,
+47,1980,Independent,6,6,0,0.5,,,,,4.65,3.82,,,,,,Don Nehlen (6-6),,,Ind,12,0.5,1980,1980s,Even Season,False,,,,0.83,False,False,False,0.0,,
+46,1981,Independent,9,3,0,0.75,,,,,14.54,5.87,,17,17,,,Don Nehlen (9-3),Peach Bowl (W),,Ind,12,0.75,1980,1980s,Winning Season,True,Peach Bowl,W,True,8.67,False,True,True,0.0,,
+45,1982,Independent,9,3,0,0.75,,,,,13.25,5.67,,10,19,,,Don Nehlen (9-3),Gator Bowl (L),,Ind,12,0.75,1980,1980s,Winning Season,True,Gator Bowl,L,False,7.58,False,True,True,0.0,,
+44,1983,Independent,9,3,0,0.75,,,,,12.24,4.66,,4,16,,,Don Nehlen (9-3),Hall of Fame Classic (W),,Ind,12,0.75,1980,1980s,Winning Season,True,Hall of Fame Classic,W,True,7.58,False,True,True,0.0,,
+43,1984,Independent,8,4,0,0.667,,,,,10.24,4.16,,12,,,,Don Nehlen (8-4),Bluebonnet Bowl (W),,Ind,12,0.6666666666666666,1980,1980s,Winning Season,True,Bluebonnet Bowl,W,True,6.08,False,True,False,0.00033333333333340764,,
+42,1985,Independent,7,3,1,0.682,,,,,4.88,2.24,,,,,,Don Nehlen (7-3-1),,,Ind,11,0.6818181818181818,1980,1980s,Winning Season,False,,,,2.64,False,False,False,0.0001818181818182829,,
+41,1986,Independent,4,7,0,0.364,,,,,-1.35,3.56,,,,,,Don Nehlen (4-7),,,Ind,11,0.36363636363636365,1980,1980s,Losing Season,False,,,,-4.91,False,False,False,0.0003636363636363438,,
+40,1987,Independent,6,6,0,0.5,,,,,7.73,1.98,,,,,,Don Nehlen (6-6),Sun Bowl (L),,Ind,12,0.5,1980,1980s,Even Season,True,Sun Bowl,L,False,5.75,False,False,False,0.0,,
+39,1988,Independent,11,1,0,0.917,,,,,19.06,1.31,16,3,5,,,Don Nehlen (11-1),Fiesta Bowl (L),,Ind,12,0.9166666666666666,1980,1980s,Winning Season,True,Fiesta Bowl,L,False,17.75,True,True,True,0.00033333333333340764,,
+38,1989,Independent,8,3,1,0.708,,,,,7.81,1.23,17,9,21,,,Don Nehlen (8-3-1),Gator Bowl (L),,Ind,12,0.7083333333333334,1980,1980s,Winning Season,True,Gator Bowl,L,False,6.58,True,True,True,0.00033333333333340764,,
+37,1990,Independent,4,7,0,0.364,,,,,-3.32,-0.42,25,25,,,,Don Nehlen (4-7),,,Ind,11,0.36363636363636365,1990,1990s,Losing Season,False,,,,-2.9,True,True,False,0.0003636363636363438,,
+36,1991,Big East,6,5,0,0.545,3,4,0,0.429,4.2,5.11,,,,,,Don Nehlen (6-5),,,Big East,11,0.5454545454545454,1990,1990s,Winning Season,False,,,,-0.91,False,False,False,0.0004545454545453742,7,0.42857142857142855
+35,1992,Big East,5,4,2,0.545,2,3,1,0.417,4.72,1.72,,24,,,,Don Nehlen (5-4-2),,,Big East,11,0.5454545454545454,1990,1990s,Winning Season,False,,,,3.0,False,True,False,0.0004545454545453742,6,0.4166666666666667
+34,1993,Big East,11,1,0,0.917,7,0,0,1.0,13.83,1.17,,3,7,,,Don Nehlen (11-1),Sugar Bowl (L),,Big East,12,0.9166666666666666,1990,1990s,Winning Season,True,Sugar Bowl,L,False,12.66,False,True,True,0.00033333333333340764,7,1.0
+33,1994,Big East,7,6,0,0.538,4,3,0,0.571,1.27,0.58,24,24,,,,Don Nehlen (7-6),Carquest Bowl (L),,Big East,13,0.5384615384615384,1990,1990s,Winning Season,True,Carquest Bowl,L,False,0.69,True,True,False,0.00046153846153840217,7,0.5714285714285714
+32,1995,Big East,5,6,0,0.455,4,3,0,0.571,1.49,0.49,23,23,,,,Don Nehlen (5-6),,,Big East,11,0.45454545454545453,1990,1990s,Losing Season,False,,,,1.0,True,True,False,0.00045454545454548523,7,0.5714285714285714
+31,1996,Big East,8,4,0,0.667,4,3,0,0.571,8.88,1.46,,12,,,,Don Nehlen (8-4),Gator Bowl (L),,Big East,12,0.6666666666666666,1990,1990s,Winning Season,True,Gator Bowl,L,False,7.42,False,True,False,0.00033333333333340764,7,0.5714285714285714
+30,1997,Big East,7,5,0,0.583,4,3,0,0.571,1.62,-2.63,,17,,,,Don Nehlen (7-5),Carquest Bowl (L),,Big East,12,0.5833333333333334,1990,1990s,Winning Season,True,Carquest Bowl,L,False,4.25,False,True,False,0.00033333333333340764,7,0.5714285714285714
+29,1998,Big East,8,4,0,0.667,5,2,0,0.714,11.04,1.54,11,11,,,,Don Nehlen (8-4),Insight Bowl (L),,Big East,12,0.6666666666666666,1990,1990s,Winning Season,True,Insight Bowl,L,False,9.5,True,True,False,0.00033333333333340764,7,0.7142857142857143
+28,1999,Big East,4,7,0,0.364,3,4,0,0.429,-0.35,1.65,,,,,,Don Nehlen (4-7),,,Big East,11,0.36363636363636365,1990,1990s,Losing Season,False,,,,-2.0,False,False,False,0.0003636363636363438,7,0.42857142857142855
+27,2000,Big East,7,5,0,0.583,3,4,0,0.429,6.29,5.54,,,,,,Don Nehlen (7-5),Music City Bowl (W),,Big East,12,0.5833333333333334,2000,2000s,Winning Season,True,Music City Bowl,W,True,0.75,False,False,False,0.00033333333333340764,7,0.42857142857142855
+26,2001,Big East,3,8,0,0.273,1,6,0,0.143,-0.82,4.45,,,,,,Rich Rodriguez (3-8),,,Big East,11,0.2727272727272727,2000,2000s,Losing Season,False,,,,-5.27,False,False,False,0.00027272727272731334,7,0.14285714285714285
+25,2002,Big East,9,4,0,0.692,6,1,0,0.857,7.3,2.3,,15,25,,,Rich Rodriguez (9-4),Continental Tire Bowl (L),,Big East,13,0.6923076923076923,2000,2000s,Winning Season,True,Continental Tire Bowl,L,False,5.0,False,True,True,0.0003076923076923421,7,0.8571428571428571
+24,2003,Big East,8,5,0,0.615,6,1,0,0.857,6.51,1.51,,20,,,,Rich Rodriguez (8-5),Gator Bowl (L),,Big East,13,0.6153846153846154,2000,2000s,Winning Season,True,Gator Bowl,L,False,5.0,False,True,False,0.00038461538461542766,7,0.8571428571428571
+23,2004,Big East,8,4,0,0.667,4,2,0,0.667,5.27,-2.65,10,6,,,,Rich Rodriguez (8-4),Gator Bowl (L),,Big East,12,0.6666666666666666,2000,2000s,Winning Season,True,Gator Bowl,L,False,7.92,True,True,False,0.00033333333333340764,6,0.6666666666666666
+22,2005,Big East,11,1,0,0.917,7,0,0,1.0,13.05,0.71,,5,5,,,Rich Rodriguez (11-1),Sugar Bowl (W),,Big East,12,0.9166666666666666,2000,2000s,Winning Season,True,Sugar Bowl,W,True,12.34,False,True,True,0.00033333333333340764,7,1.0
+21,2006,Big East,11,2,0,0.846,5,2,0,0.714,16.8,2.1,5,3,10,,,Rich Rodriguez (11-2),Gator Bowl (W),,Big East,13,0.8461538461538461,2000,2000s,Winning Season,True,Gator Bowl,W,True,14.7,True,True,True,0.00015384615384617106,7,0.7142857142857143
+20,2007,Big East,11,2,0,0.846,5,2,0,0.714,19.09,3.4,3,2,6,,,"Bill Stewart (1-0), Rich Rodriguez (10-2)",Fiesta Bowl (W),,Big East,13,0.8461538461538461,2000,2000s,Winning Season,True,Fiesta Bowl,W,True,15.69,True,True,True,0.00015384615384617106,7,0.7142857142857143
+19,2008,Big East,9,4,0,0.692,5,2,0,0.714,7.09,0.09,8,8,23,,,Bill Stewart (9-4),Meineke Car Care Bowl (W),,Big East,13,0.6923076923076923,2000,2000s,Winning Season,True,Meineke Car Care Bowl,W,True,7.0,True,True,True,0.0003076923076923421,7,0.7142857142857143
+18,2009,Big East,9,4,0,0.692,5,2,0,0.714,7.48,2.48,,18,25,,,Bill Stewart (9-4),Gator Bowl (L),,Big East,13,0.6923076923076923,2000,2000s,Winning Season,True,Gator Bowl,L,False,5.0,False,True,True,0.0003076923076923421,7,0.7142857142857143
+17,2010,Big East,9,4,0,0.692,5,2,0,0.714,9.51,0.12,25,20,,,,Bill Stewart (9-4),Champs Sports Bowl (L),,Big East,13,0.6923076923076923,2010,2010s,Winning Season,True,Champs Sports Bowl,L,False,9.39,True,True,False,0.0003076923076923421,7,0.7142857142857143
+16,2011,Big East,10,3,0,0.769,5,2,0,0.714,8.65,0.96,24,11,17,,,Dana Holgorsen (10-3),Orange Bowl (W),,Big East,13,0.7692307692307693,2010,2010s,Winning Season,True,Orange Bowl,W,True,7.69,True,True,True,0.0002307692307692566,7,0.7142857142857143
+15,2012,Big 12,7,6,0,0.538,4,5,0,0.444,4.03,4.34,11,5,,,,Dana Holgorsen (7-6),Pinstripe Bowl (L),,Big 12,13,0.5384615384615384,2010,2010s,Winning Season,True,Pinstripe Bowl,L,False,-0.31,True,True,False,0.00046153846153840217,9,0.4444444444444444
+14,2013,Big 12,4,8,0,0.333,2,7,0,0.222,-3.74,2.1,,,,,,Dana Holgorsen (4-8),,,Big 12,12,0.3333333333333333,2010,2010s,Losing Season,False,,,,-5.84,False,False,False,0.0003333333333332966,9,0.2222222222222222
+13,2014,Big 12,7,6,0,0.538,5,4,0,0.556,8.07,4.45,,20,,20,,Dana Holgorsen (7-6),Liberty Bowl (L),,Big 12,13,0.5384615384615384,2010,2010s,Winning Season,True,Liberty Bowl,L,False,3.62,False,True,False,0.00046153846153840217,9,0.5555555555555556
+12,2015,Big 12,8,5,0,0.615,4,5,0,0.444,7.59,2.21,,23,,,,Dana Holgorsen (8-5),Cactus Bowl (W),,Big 12,13,0.6153846153846154,2010,2010s,Winning Season,True,Cactus Bowl,W,True,5.38,False,True,False,0.00038461538461542766,9,0.4444444444444444
+11,2016,Big 12,10,3,0,0.769,7,2,0,0.778,9.57,2.03,,10,18,14,16,Dana Holgorsen (10-3),Russell Athletic Bowl (L),,Big 12,13,0.7692307692307693,2010,2010s,Winning Season,True,Russell Athletic Bowl,L,False,7.54,False,True,True,0.0002307692307692566,9,0.7777777777777778
+10,2017,Big 12,7,6,0,0.538,5,4,0,0.556,4.84,3.07,22,22,,,,Dana Holgorsen (7-6),Heart of Dallas Bowl (L),,Big 12,13,0.5384615384615384,2010,2010s,Winning Season,True,Heart of Dallas Bowl,L,False,1.77,True,True,False,0.00046153846153840217,9,0.5555555555555556
+9,2018,Big 12,8,4,0,0.667,6,3,0,0.667,12.6,3.85,17,6,20,9,16,Dana Holgorsen (8-4),Camping World Bowl (L),,Big 12,12,0.6666666666666666,2010,2010s,Winning Season,True,Camping World Bowl,L,False,8.75,True,True,True,0.00033333333333340764,9,0.6666666666666666
+8,2019,Big 12,5,7,0,0.417,3,6,0,0.333,-2.92,3.16,,,,,,Neal Brown (5-7),,,Big 12,12,0.4166666666666667,2010,2010s,Losing Season,False,,,,-6.08,False,False,False,0.0003333333333332966,9,0.3333333333333333
+7,2020,Big 12,6,4,0,0.6,4,4,0,0.5,5.97,1.07,,,,,,Neal Brown (6-4),Liberty Bowl (W),,Big 12,10,0.6,2020,2020s,Winning Season,True,Liberty Bowl,W,True,4.9,False,False,False,0.0,8,0.5
+6,2021,Big 12,6,7,0,0.462,4,5,0,0.444,1.54,3.85,,,,,,Neal Brown (6-7),Guaranteed Rate Bowl (L),,Big 12,13,0.46153846153846156,2020,2020s,Losing Season,True,Guaranteed Rate Bowl,L,False,-2.31,False,False,False,0.0004615384615384577,9,0.4444444444444444
+5,2022,Big 12,5,7,0,0.417,3,6,0,0.333,2.9,6.06,,,,,,Neal Brown (5-7),,,Big 12,12,0.4166666666666667,2020,2020s,Losing Season,False,,,,-3.16,False,False,False,0.0003333333333332966,9,0.3333333333333333
+4,2023,Big 12,9,4,0,0.692,6,3,0,0.667,7.03,1.95,,,,,,Neal Brown (9-4),Duke's Mayo Bowl (W),,Big 12,13,0.6923076923076923,2020,2020s,Winning Season,True,Duke's Mayo Bowl,W,True,5.08,False,False,False,0.0003076923076923421,9,0.6666666666666666
+3,2024,Big 12,6,7,0,0.462,5,4,0,0.556,0.66,3.05,,,,,,"Neal Brown (6-6), Chad Scott (0-1)",Frisco Bowl (L),,Big 12,13,0.46153846153846156,2020,2020s,Losing Season,True,Frisco Bowl,L,False,-2.39,False,False,False,0.0004615384615384577,9,0.5555555555555556
+2,2025,Big 12,4,8,0,0.333,2,7,0,0.222,-1.29,5.62,,,,,,Rich Rodriguez (4-8),,,Big 12,12,0.3333333333333333,2020,2020s,Losing Season,False,,,,-6.91,False,False,False,0.0003333333333332966,9,0.2222222222222222
+1,2026,Big 12,5,7,0,0.417,2,7,0,0.222,1.11,5.27,,,,,,Rich Rodriguez (5-7),,,Big 12,12,0.4166666666666667,2020,2020s,Losing Season,False,,,,-4.16,False,False,False,0.0003333333333332966,9,0.2222222222222222
